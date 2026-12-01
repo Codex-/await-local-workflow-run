@@ -40,7 +40,7 @@
     "@types/node": "^20.19.25",
     "@vitest/coverage-v8": "^4.0.18",
     "chalk": "^6.0.1",
-    "changelogithub": "^14.0.0",
+    "changelogithub": "^15.0.5",
     "esbuild": "^0.28.0",
     "eslint": "^9.39.1",
     "eslint-config-prettier": "^10.1.8",
